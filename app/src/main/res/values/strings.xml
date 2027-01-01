@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Zam Zam</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_sync">Sync</string>
+    <string name="action_new_token">New Token</string>
+    <string name="action_new_report">New Report</string>
+    <string name="action_sync_now">Sync Now</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="cd_app_logo">Zam Zam logo</string>
+    <string name="cd_search">Search records</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_token">Issue new token</string>
+    <string name="cd_add_report">Add new lab report</string>
+    <string name="cd_sync_status">Sync status</string>
+    <string name="cd_clinic_header">Zam Zam banner illustration</string>
+    <string name="cd_empty_state">Empty clinic clipboard illustration</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+</resources>

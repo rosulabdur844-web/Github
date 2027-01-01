@@ -1,0 +1,6 @@
+{
+  "name": "Zam Zam",
+  "description": "Offline-first clinic token queue and lab report manager with LAN server sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
